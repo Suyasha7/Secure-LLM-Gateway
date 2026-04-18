@@ -1,0 +1,32 @@
+{
+  "name": "securellm-gateway",
+  "version": "1.0.0",
+  "description": "Secure AI API Gateway with Threat Modeling & Validation — A production-grade middleware between user input and Gemini LLM with multi-layered security.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "ai",
+    "security",
+    "llm",
+    "gemini",
+    "prompt-injection",
+    "threat-modeling"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "mongoose": "^8.10.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
